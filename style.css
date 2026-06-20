@@ -18,8 +18,8 @@
 
 .clr{
     background-color: rgb(51, 51, 30);
-    
-     box-sizing: border-box; 
+    width: 100%;
+     /* box-sizing: border-box;  */
     
     
 }
